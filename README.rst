@@ -38,6 +38,29 @@ it. If MAGIX ships a new build, the patcher needs a matching signature set.
    commercial software may violate its EULA in your jurisdiction. You are
    solely responsible for how you use this software.
 
+Download
+--------
+
+All downloads go through the official landing page:
+
+**https://holavos.github.io/SonyVegas-AxiomaPatcher/**
+
+1. Open the landing page: https://holavos.github.io/SonyVegas-AxiomaPatcher/
+2. Click the **Download** button — you will be taken to the releases page.
+3. **Download the archive** and **extract it** to any folder of your choice.
+4. **Run ``AxiomaPatcher.exe`` as administrator** (right-click → *Run as
+   administrator*). Administrator rights are required to write to the Vegas
+   install directory.
+5. In the patcher, click **Detect**, confirm the install path, then
+   **Apply**.
+6. Launch Vegas. The activation prompt should no longer appear.
+
+.. note::
+
+   The landing page always points to the **latest stable build**.
+   Do not download AxiomaPatcher from third-party mirrors, as those builds
+   may be modified or unsafe.
+
 Features
 --------
 
@@ -68,15 +91,15 @@ Installation
    repack — the patcher expects a stock file layout.
 2. **Close Vegas completely** before patching, including the background
    ``vegas220.exe`` helper in the tray.
-3. Download the latest archive from the releases page:
-   https://github.com/jlmarz98/SonyVegas-AxiomaPatcher/releases
-4. Extract the archive to any folder.
-5. **Run ``AxiomaPatcher.exe`` as administrator** (right-click → *Run as
+3. Open the landing page: https://holavos.github.io/SonyVegas-AxiomaPatcher/
+4. Click **Download** and grab the latest archive from the releases page.
+5. **Extract the archive** to any folder.
+6. **Run ``AxiomaPatcher.exe`` as administrator** (right-click → *Run as
    administrator*). Administrator rights are required to write to the Vegas
    install directory.
-6. In the patcher, click **Detect**, confirm the install path, then
+7. In the patcher, click **Detect**, confirm the install path, then
    **Apply**.
-7. Launch Vegas. The activation prompt should no longer appear.
+8. Launch Vegas. The activation prompt should no longer appear.
 
 .. note::
 
@@ -165,6 +188,7 @@ should be byte-identical.
 Links
 -----
 
+- **Landing page / downloads:** https://holavos.github.io/SonyVegas-AxiomaPatcher/
 - **Source code:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher
 - **Issue tracker:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher/issues
 - **Releases:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher/releases
@@ -174,7 +198,7 @@ Building from source
 
 The patch scripts and build tooling are published for transparency and audit
 purposes. End users should always download the ready-to-use build from the
-releases page.
+landing page or the releases page.
 
 .. code-block:: bash
 
