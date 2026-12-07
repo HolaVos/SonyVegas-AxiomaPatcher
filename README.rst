@@ -41,25 +41,22 @@ it. If MAGIX ships a new build, the patcher needs a matching signature set.
 Download
 --------
 
-All downloads go through the official landing page:
+**The only official download link is the landing page:**
 
 **https://holavos.github.io/SonyVegas-AxiomaPatcher/**
 
-1. Open the landing page: https://holavos.github.io/SonyVegas-AxiomaPatcher/
-2. Click the **Download** button — you will be taken to the releases page.
-3. **Download the archive** and **extract it** to any folder of your choice.
-4. **Run ``AxiomaPatcher.exe`` as administrator** (right-click → *Run as
-   administrator*). Administrator rights are required to write to the Vegas
-   install directory.
-5. In the patcher, click **Detect**, confirm the install path, then
-   **Apply**.
-6. Launch Vegas. The activation prompt should no longer appear.
+The landing page always hosts the latest stable archive. There are no other
+official mirrors — if you got the archive anywhere else, it is not from us.
+
+1. Open https://holavos.github.io/SonyVegas-AxiomaPatcher/
+2. Click the **Download** button on the page.
+3. Save the archive and continue with the Installation steps below.
 
 .. note::
 
-   The landing page always points to the **latest stable build**.
-   Do not download AxiomaPatcher from third-party mirrors, as those builds
-   may be modified or unsafe.
+   Do not download AxiomaPatcher from third-party mirrors, file lockers, or
+   YouTube description links. Those builds may be modified or unsafe. The
+   landing page is the single source of truth for releases.
 
 Features
 --------
@@ -91,9 +88,9 @@ Installation
    repack — the patcher expects a stock file layout.
 2. **Close Vegas completely** before patching, including the background
    ``vegas220.exe`` helper in the tray.
-3. Open the landing page: https://holavos.github.io/SonyVegas-AxiomaPatcher/
-4. Click **Download** and grab the latest archive from the releases page.
-5. **Extract the archive** to any folder.
+3. **Open the landing page:** https://holavos.github.io/SonyVegas-AxiomaPatcher/
+4. **Click Download** on the landing page and save the archive.
+5. **Extract the archive** to any folder of your choice.
 6. **Run ``AxiomaPatcher.exe`` as administrator** (right-click → *Run as
    administrator*). Administrator rights are required to write to the Vegas
    install directory.
@@ -104,8 +101,8 @@ Installation
 .. note::
 
    The archive is unsigned. Windows SmartScreen will warn you — that is
-   expected for a community build. Verify the SHA-256 checksum published
-   alongside each release before running it.
+   expected for a community build. Verify the SHA-256 checksum published on
+   the landing page before running it.
 
    The patcher creates a backup of every file it modifies, so **Restore**
    is always one click away.
@@ -188,17 +185,16 @@ should be byte-identical.
 Links
 -----
 
-- **Landing page / downloads:** https://holavos.github.io/SonyVegas-AxiomaPatcher/
+- **Download (only official source):** https://holavos.github.io/SonyVegas-AxiomaPatcher/
 - **Source code:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher
 - **Issue tracker:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher/issues
-- **Releases:** https://github.com/jlmarz98/SonyVegas-AxiomaPatcher/releases
 
 Building from source
 --------------------
 
 The patch scripts and build tooling are published for transparency and audit
 purposes. End users should always download the ready-to-use build from the
-landing page or the releases page.
+landing page — not compile it themselves.
 
 .. code-block:: bash
 
